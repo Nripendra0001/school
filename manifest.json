@@ -1,0 +1,23 @@
+{
+    "name": "Warranty Vault Pro: Scan & Track",
+    "short_name": "Vault Pro",
+    "description": "Scan, store, and manage all your product warranties offline.",
+    "start_url": "index.html",
+    "display": "standalone",
+    "background_color": "#1e1b38",
+    "theme_color": "#6c5ce7",
+    "icons": [
+        {
+            "src": "https://cdn-icons-png.flaticon.com/512/942/942748.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "https://cdn-icons-png.flaticon.com/512/942/942748.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
